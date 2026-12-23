@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite thread-count="2" parallel="tests" name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="2" parallel="tests" name="Test1(failed)">
+    <parameter name="BROWSER" value="chrome"/>
+    <classes>
+      <class name="vTigerTest.CreatingNewOrganizationsPageTest">
+        <methods>
+          <include name="beforeConfigure"/>
+          <include name="logout"/>
+          <include name="afterConfigur"/>
+          <include name="afterClass"/>
+          <include name="searchOrg1"/>
+          <include name="createOrg"/>
+          <include name="searchOrg"/>
+          <include name="launchBrowser"/>
+          <include name="beforeMethod"/>
+        </methods>
+      </class> <!-- vTigerTest.CreatingNewOrganizationsPageTest -->
+    </classes>
+  </test> <!-- Test1(failed) -->
+</suite> <!-- Failed suite [Suite] -->
